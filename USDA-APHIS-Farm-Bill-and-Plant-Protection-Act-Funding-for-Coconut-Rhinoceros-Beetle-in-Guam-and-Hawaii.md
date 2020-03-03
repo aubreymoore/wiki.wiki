@@ -1,4 +1,5 @@
 <center>
+
 Fiscal year*| 	Guam|	Hawaii
 ----|----:|----:
 [2014](http://www.aphis.usda.gov/newsroom/2014/04/pdf/fy14_farm_bill_spending_plan.pdf)|$180,000|$2,448,000
