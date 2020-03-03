@@ -7,7 +7,7 @@ Fiscal year*| 	Guam|	Hawaii
 [2018](https://www.aphis.usda.gov/plant_health/farmbill-section10007/fy18/FY2018-PPDMDPP-Spending-Plan.pdf)|	$400,000|	$1,891,880
 [2019](https://www.aphis.usda.gov/plant_health/ppa-7721/FY19/fy19-ppdmdpp-spending-plan.pdf)|	$400,000|	$1,730,555
 [2020](https://www.aphis.usda.gov/plant_health/ppa-7721/fy20/fy20-ppdmdpp-spending-plan.pdf)|	$0|	$62,085
-Total|	$1,884,844|	$10,956,904
+**Total**|**$1,884,844**|**$10,956,904**
 
 *Click on fiscal year for details.	
 
