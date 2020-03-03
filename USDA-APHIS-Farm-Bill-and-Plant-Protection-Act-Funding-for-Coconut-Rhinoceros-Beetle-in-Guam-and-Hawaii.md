@@ -9,6 +9,7 @@ Fiscal year*| 	Guam|	Hawaii
 2020|	$0|	$62,085
 ----|----|----
 Total|	$1,884,844|	$10,956,904
+----|----|----
 
 *Click on fiscal year for details.		
 
