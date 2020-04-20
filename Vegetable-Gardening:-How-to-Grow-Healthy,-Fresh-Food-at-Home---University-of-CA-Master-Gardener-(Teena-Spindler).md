@@ -3,7 +3,7 @@
 
 ![](https://i.ytimg.com/an_webp/xLP4jkVgETc/mqdefault_6s.webp?du=3000&sqp=CMSy-PQF&rs=AOn4CLCFiI-cjMJt0myh3AA0La-FN8uDvA)
 
-![](https://i.ytimg.com/an_webp/xLP4jkVgETc/mqdefault_6s.webp)
+![](https://i.ytimg.com/an_webp/xLP4jkVgETc)
 
 
 * [02b. Planting Seeds](https://youtu.be/60E7JMkIPDM)
