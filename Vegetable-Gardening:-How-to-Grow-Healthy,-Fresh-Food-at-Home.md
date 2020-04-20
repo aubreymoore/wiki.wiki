@@ -1,3 +1,5 @@
+The following YouTube videos are authored by Teena Spindler, University of CA Master Gardener.
+
 * [01. Introduction](https://youtu.be/xhkBVVzsg8s)
 * [02a. Let's Get Started](https://youtu.be/PV-ab6RBOZA)
 * [02b. Planting Seeds](https://youtu.be/60E7JMkIPDM)
