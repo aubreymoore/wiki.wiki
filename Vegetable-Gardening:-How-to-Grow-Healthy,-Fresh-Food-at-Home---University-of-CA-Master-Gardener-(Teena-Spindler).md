@@ -3,7 +3,7 @@
 * [02b. Planting Seeds](https://youtu.be/60E7JMkIPDM)
 * [05a. Choosing Plants](https://youtu.be/QBIEZuS5xXo)
 
-https://i.ytimg.com/an_webp/QBIEZuS5xXo/mqdefault_6s.webp?du=3000&sqp=CN6W-PQF&rs=AOn4CLBBcUowI0FD9ubIX9ZKjhnB7KG4rw
+![](https://i.ytimg.com/an_webp/QBIEZuS5xXo/mqdefault_6s.webp?du=3000&sqp=CN6W-PQF&rs=AOn4CLBBcUowI0FD9ubIX9ZKjhnB7KG4rw)
 
 * [05c. Choosing Plants](https://youtu.be/pt7hGMb4pdo)
 * [07b. Maintenance](https://youtu.be/XVvYqwnx2ds)
