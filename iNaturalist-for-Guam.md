@@ -15,14 +15,14 @@ https://www.inaturalist.org/pages/video+tutorials
 [![](https://i.vimeocdn.com/video/770470970.jpg)](https://player.vimeo.com/video/246153496)
 
 ## Geotagging DSLR Photos in the Field
-[![]()](https://player.vimeo.com/video/175298466)
+[![](https://i.vimeocdn.com/video/582378407.jpg)](https://player.vimeo.com/video/175298466)
 
 ## Duplicating an Observation
-[![](https://player.vimeo.com/video/288774706)]()
+[![]()](https://player.vimeo.com/video/288774706)
 
 ## Adding a photo or sound to an Observation
-[![](https://player.vimeo.com/video/289168727)]()
+[![]()](https://player.vimeo.com/video/289168727)
 
 ## Exploring Observations with iNaturalist
-[![](https://player.vimeo.com/video/331279497)]()
+[![]()](https://player.vimeo.com/video/331279497)
 
