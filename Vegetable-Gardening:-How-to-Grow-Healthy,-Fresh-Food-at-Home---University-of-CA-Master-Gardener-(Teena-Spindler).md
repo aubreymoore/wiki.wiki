@@ -1,11 +1,12 @@
 * [01. Introduction](https://youtu.be/xhkBVVzsg8s)
 * [02a. Let's Get Started](https://youtu.be/PV-ab6RBOZA)
+* [02b. Planting Seeds](https://youtu.be/60E7JMkIPDM)
+* [05a. Choosing Plants](https://youtu.be/QBIEZuS5xXo)
+
+https://i.ytimg.com/an_webp/QBIEZuS5xXo/mqdefault_6s.webp?du=3000&sqp=CN6W-PQF&rs=AOn4CLBBcUowI0FD9ubIX9ZKjhnB7KG4rw
+
+* [05c. Choosing Plants](https://youtu.be/pt7hGMb4pdo)
 * [07b. Maintenance](https://youtu.be/XVvYqwnx2ds)
-
-[02b. Planting Seeds](https://www.youtube.com/watch?v=60E7JMkIPDM)
-
-Choosing Plants 0.5c
-https://youtu.be/pt7hGMb4pdo
  
 Planting 0.6c
 https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fyoutu.be%2FPV-ab6RBOZA&amp;data=02%7C01%7Cpwall%40triton.uog.edu%7C86daefd7431a4346aff508d7dda4d446%7C2a652fdf10c34e4f9e94369090abfd04%7C0%7C0%7C637221572309604660&amp;sdata=hbSvFtX%2FQ1gORnVs9TAAwbz%2BSwZiLGu2IfdEkmoU60g%3D&amp;reserved=0
