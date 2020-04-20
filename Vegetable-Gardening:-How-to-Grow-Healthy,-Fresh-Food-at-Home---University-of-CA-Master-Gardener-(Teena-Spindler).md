@@ -5,6 +5,9 @@
 
 ![](https://i.ytimg.com/an_webp/QBIEZuS5xXo/mqdefault_6s.webp?du=3000&sqp=CN6W-PQF&rs=AOn4CLBBcUowI0FD9ubIX9ZKjhnB7KG4rw)
 
+![](https://i.ytimg.com/an_webp/QBIEZuS5xXo/mqdefault_6s.webp)
+
+
 * [05c. Choosing Plants](https://youtu.be/pt7hGMb4pdo)
 * [07b. Maintenance](https://youtu.be/XVvYqwnx2ds)
  
