@@ -10,7 +10,7 @@
 [![](https://i.vimeocdn.com/video/661889219.jpg)](https://player.vimeo.com/video/167341998)
 
 ## How to Use the Identify Page
-[![]()]()
+[![](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/246153496)
 
 ## Geotagging DSLR Photos in the Field
 [![]()]()
