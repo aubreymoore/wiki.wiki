@@ -7,6 +7,8 @@
 [![Alt text](https://i.vimeocdn.com/video/665755597.jpg)](https://player.vimeo.com/video/167431843)
 
 ## How to Take Identifiable Photos
+[![Alt text](https://i.vimeocdn.com/video/661889219.jpg)](https://player.vimeo.com/video/167341998)
+
 ## How to Use the Identify Page
 ## Geotagging DSLR Photos in the Field
 ## Duplicating an Observation
