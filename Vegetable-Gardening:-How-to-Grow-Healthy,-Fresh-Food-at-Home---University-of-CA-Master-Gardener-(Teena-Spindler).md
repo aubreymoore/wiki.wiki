@@ -1,6 +1,11 @@
 * [01. Introduction](https://youtu.be/xhkBVVzsg8s)
 * [02a. Let's Get Started](https://youtu.be/PV-ab6RBOZA)
+
 ![](https://i.ytimg.com/an_webp/xLP4jkVgETc/mqdefault_6s.webp?du=3000&sqp=CMSy-PQF&rs=AOn4CLCFiI-cjMJt0myh3AA0La-FN8uDvA)
+
+![](https://i.ytimg.com/an_webp/xLP4jkVgETc/mqdefault_6s.webp)
+
+
 * [02b. Planting Seeds](https://youtu.be/60E7JMkIPDM)
 * [05a. Choosing Plants](https://youtu.be/QBIEZuS5xXo)
 
