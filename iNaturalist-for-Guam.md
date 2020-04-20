@@ -1,7 +1,7 @@
 # Video Tutorials
 
 ## Adding an Observation on a Mobile Device
-[![Alt text](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/162581545)
+[![](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/162581545)
 
 ## Adding an Observation via the Web
 [![Alt text](https://i.vimeocdn.com/video/665755597.jpg)](https://player.vimeo.com/video/167431843)
