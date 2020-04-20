@@ -12,10 +12,10 @@ https://www.inaturalist.org/pages/video+tutorials
 [![](https://i.vimeocdn.com/video/661889219.jpg)](https://player.vimeo.com/video/167341998)
 
 ## How to Use the Identify Page
-[![](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/246153496)
+[![](https://i.vimeocdn.com/video/770470970.jpg)](https://player.vimeo.com/video/246153496)
 
 ## Geotagging DSLR Photos in the Field
-[![](https://player.vimeo.com/video/175298466)]()
+[![]()](https://player.vimeo.com/video/175298466)
 
 ## Duplicating an Observation
 [![](https://player.vimeo.com/video/288774706)]()
