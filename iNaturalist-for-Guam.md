@@ -4,13 +4,22 @@
 [![](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/162581545)
 
 ## Adding an Observation via the Web
-[![Alt text](https://i.vimeocdn.com/video/665755597.jpg)](https://player.vimeo.com/video/167431843)
+[![](https://i.vimeocdn.com/video/665755597.jpg)](https://player.vimeo.com/video/167431843)
 
 ## How to Take Identifiable Photos
-[![Alt text](https://i.vimeocdn.com/video/661889219.jpg)](https://player.vimeo.com/video/167341998)
+[![](https://i.vimeocdn.com/video/661889219.jpg)](https://player.vimeo.com/video/167341998)
 
 ## How to Use the Identify Page
+[![]()]()
+
 ## Geotagging DSLR Photos in the Field
+[![]()]()
+
 ## Duplicating an Observation
+[![]()]()
+
 ## Adding a photo or sound to an Observation
+[![]()]()
+
 ## Exploring Observations with iNaturalist
+[![]()]()
