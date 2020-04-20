@@ -15,4 +15,4 @@ The following YouTube videos are authored by Teena Spindler, University of CA Ma
 * [07c. Maintenance - Part 3](https://youtu.be/YQAi6CjK35s)
 * [07d. Maintenance - Part 4](https://youtu.be/PFPdIFIKYMw)
 * [08a. Harvesting & Storage - Part 1](https://youtu.be/qnqqiBqw8Ok)
-* [08b. Harvesting & Storage - Part 2](last part)](https://youtu.be/niwwVj3iTrY)
+* [08b. Harvesting & Storage - Part 2](https://youtu.be/niwwVj3iTrY)
