@@ -1,11 +1,10 @@
 # Video Tutorials
-
-https://www.inaturalist.org/pages/video+tutorials
+[Source](https://www.inaturalist.org/pages/video+tutorials)
 
 ### [Adding an Observation on a Mobile Device](https://player.vimeo.com/video/162581545)
 [![](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/162581545)
 
-[Adding an Observation via the Web](https://player.vimeo.com/video/167431843)
+### [Adding an Observation via the Web](https://player.vimeo.com/video/167431843)
 [![](https://i.vimeocdn.com/video/665755597.jpg)](https://player.vimeo.com/video/167431843)
 
 ## How to Take Identifiable Photos
