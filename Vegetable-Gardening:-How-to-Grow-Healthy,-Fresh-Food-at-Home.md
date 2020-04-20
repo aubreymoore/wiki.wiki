@@ -1,4 +1,4 @@
-The following YouTube videos are authored by Teena Spindler, University of CA Master Gardener.
+The following YouTube videos were created by Teena Spindler, University of CA Master Gardener.
 
 * [01. Introduction](https://youtu.be/xhkBVVzsg8s)
 * [02a. Let's Get Started](https://youtu.be/PV-ab6RBOZA)
