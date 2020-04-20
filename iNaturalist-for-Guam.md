@@ -18,11 +18,11 @@ https://www.inaturalist.org/pages/video+tutorials
 [![](https://i.vimeocdn.com/video/582378407.jpg)](https://player.vimeo.com/video/175298466)
 
 ## Duplicating an Observation
-[![]()](https://player.vimeo.com/video/288774706)
+[![](https://i.vimeocdn.com/video/724270552.jpg)](https://player.vimeo.com/video/288774706)
 
 ## Adding a photo or sound to an Observation
-[![]()](https://player.vimeo.com/video/289168727)
+[![](https://i.vimeocdn.com/video/724753891.jpg)](https://player.vimeo.com/video/289168727)
 
 ## Exploring Observations with iNaturalist
-[![]()](https://player.vimeo.com/video/331279497)
+[![](https://i.vimeocdn.com/video/776603708.jpg)](https://player.vimeo.com/video/331279497)
 
