@@ -4,7 +4,7 @@
 [![Alt text](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/162581545)
 
 ## Adding an Observation via the Web
-[![Alt text](https://i.vimeocdn.com/video/672001636.jpg)](https://player.vimeo.com/video/167431843)
+[![Alt text](https://i.vimeocdn.com/video/665755597.jpg)](https://player.vimeo.com/video/167431843)
 
     How to Take Identifiable Photos
     How to Use the Identify Page
