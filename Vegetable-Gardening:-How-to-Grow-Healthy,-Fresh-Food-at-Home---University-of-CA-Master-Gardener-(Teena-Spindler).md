@@ -2,18 +2,8 @@
 * [02a. Let's Get Started](https://youtu.be/PV-ab6RBOZA)
 * [07b. Maintenance](https://youtu.be/XVvYqwnx2ds)
 
+[02b. Planting Seeds](https://www.youtube.com/watch?v=60E7JMkIPDM)
 
-
-Vegetable Gardening: How to Grow Healthy, Fresh Food at Home - University of CA Master Gardener (Teena Spindler)
-
-Introduction to starting an Edible Garden 0.1
-https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fyoutu.be%2FxhkBVVzsg8s&amp;data=02%7C01%7Cpwall%40triton.uog.edu%7C408852703586414dc9a208d7dda43fb2%7C2a652fdf10c34e4f9e94369090abfd04%7C0%7C0%7C637221569831134373&amp;sdata=flm5Emln3KLIcgu1c%2F1coFQkyAmnRQ%2B0RLVrKvKgVxI%3D&amp;reserved=0
-
-Getting Started 02.a
-https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fyoutu.be%2FPV-ab6RBOZA&amp;data=02%7C01%7Cpwall%40triton.uog.edu%7C86daefd7431a4346aff508d7dda4d446%7C2a652fdf10c34e4f9e94369090abfd04%7C0%7C0%7C637221572309604660&amp;sdata=hbSvFtX%2FQ1gORnVs9TAAwbz%2BSwZiLGu2IfdEkmoU60g%3D&amp;reserved=0
-
-Planting Seeds 0.2b
-https://www.youtube.com/watch?v=60E7JMkIPDM
 Choosing Plants 0.5c
 https://youtu.be/pt7hGMb4pdo
  
