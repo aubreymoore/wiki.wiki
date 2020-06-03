@@ -3,7 +3,7 @@
 
 ### _Labdia_ spp.
 Moths in this genus are commonly reared from _Leucaena leucocephala_ seed pods on Guam. 
-![]()
+![](https://github.com/aubreymoore/wiki/raw/master/images/labdia.jpg)
 
 ### _Cosmpotrix_ spp.
 ![](https://www.researchgate.net/profile/Sjaak_J_Koster/publication/303437183/figure/fig1/AS:371751251922944@1465643813759/Plate-1_W640.jpg)
