@@ -6,4 +6,7 @@ aws s3 cp my-file.txt s3://my-s3-bucket/data/
  
 #copy all files in my-data-dir into the "data" directory located in my-s3-bucket 
 aws s3 cp my-data-dir/ s3://my-s3-bucket/data/ --recursive
+
+#example
+aws s3 cp 20200627/ s3://cnas-re.uog.onepanel.io/raw-input/20200627/ --recursive
 ```
