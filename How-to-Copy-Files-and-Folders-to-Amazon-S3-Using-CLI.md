@@ -1,0 +1,1 @@
+http://bigdatums.net/2016/09/17/copy-local-files-to-s3-aws-cli/
