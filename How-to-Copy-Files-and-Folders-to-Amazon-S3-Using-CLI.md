@@ -1,1 +1,8 @@
-http://bigdatums.net/2016/09/17/copy-local-files-to-s3-aws-cli/
+From http://bigdatums.net/2016/09/17/copy-local-files-to-s3-aws-cli/
+
+ 
+#copy my-file.txt to the to the "data" directory located in my-s3-bucket 
+aws s3 cp my-file.txt s3://my-s3-bucket/data/
+ 
+#copy all files in my-data-dir into the "data" directory located in my-s3-bucket 
+aws s3 cp my-data-dir/ s3://my-s3-bucket/data/ --recursive
