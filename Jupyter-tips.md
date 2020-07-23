@@ -52,3 +52,11 @@ To see a list of installed packages:
 ```
 !pip list
 ```
+# Widgets
+
+https://towardsdatascience.com/bring-your-jupyter-notebook-to-life-with-interactive-widgets-bc12e03f0916
+
+# Displaying Multiple Images in a Cell
+
+Use ipyplot
+https://github.com/karolzak/ipyplot
