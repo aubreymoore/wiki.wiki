@@ -12,7 +12,7 @@ Fiscal year*| 	Guam|	Hawaii
 [2021](https://www.aphis.usda.gov/plant_health/ppa-7721/FY21/fy21-ppdmdpp-spending-plan.pdf)               |    $140,000      |       $2,860,000
 **Total**|**$2,024,844**|**$16,236,885**
 
-*Click on fiscal year for details. Note that Goal 6 funding for CRB is not included on the APHIS web site for 2020 and 2021 as of 2021-02-27.	
+*Click on fiscal year for details. Note that Goal 6 funding for CRB is not included on the APHIS spending plan web site for 2020 and 2021 as of 2021-02-27.	
 
 	
 
