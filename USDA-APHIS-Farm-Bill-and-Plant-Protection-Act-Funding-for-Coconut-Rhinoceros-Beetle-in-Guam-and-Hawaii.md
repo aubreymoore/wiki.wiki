@@ -10,9 +10,9 @@ Fiscal year*| 	Guam|	Hawaii
 [2019](https://www.aphis.usda.gov/plant_health/ppa-7721/FY19/fy19-ppdmdpp-spending-plan.pdf)               |	$400,000|	$1,730,555
 [2020](https://www.aphis.usda.gov/plant_health/ppa-7721/fy20/fy20-ppdmdpp-spending-plan.pdf)               |	$0      |	$2,482,066
 [2021](https://www.aphis.usda.gov/plant_health/ppa-7721/FY21/fy21-ppdmdpp-spending-plan.pdf)               |    $140,000      |       $2,860,000
-**Total**|**$**|**$**
+**Total**|**$2,024,844**|**$16,236,885**
 
-*Click on fiscal year for details. Data for FY2020 and FY2021 are incorrect (Goal 6 funding is not included).	
+*Click on fiscal year for details. Data for 2020 and 2021 are incorrect (Goal 6 funding is not included).	
 
 	
 
