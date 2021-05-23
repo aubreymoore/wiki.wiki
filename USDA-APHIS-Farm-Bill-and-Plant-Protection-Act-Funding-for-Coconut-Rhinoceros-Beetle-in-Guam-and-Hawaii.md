@@ -1,4 +1,4 @@
-![aphis ppa spending](images/aphis_ppa_spending.png)
+![aphis ppa spending](https://github.com/aubreymoore/wiki/raw/master/images/aphis_ppa_spending.png)
 
 <center>
 
