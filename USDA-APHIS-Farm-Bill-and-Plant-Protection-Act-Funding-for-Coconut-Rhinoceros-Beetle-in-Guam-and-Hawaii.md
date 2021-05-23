@@ -1,3 +1,5 @@
+![aphis ppa spending](images/aphis_ppa_spending.png)
+
 <center>
 
 Fiscal year*| 	Guam|	Hawaii
