@@ -2,4 +2,4 @@ The trunks of several coconut palms near the ALS building at the University of G
 
 This morning (2021-06-16), I observed that a brown treesnake (BTS) and become entangled in one of the nets and died. Perhaps an extremely cheap and simple BTS trap, could be developed to permanently entangle BTS climbing stems of trees.
 
-![]()
+![](https://github.com/aubreymoore/wiki/blob/master/images/20210616_085634.resized.jpg)
